@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rajan Study Hub | पढ़ाई की वेबसाइट</title>
+<style>
+:root{--blue:#2457d6;--dark:#14213d;--light:#f4f7ff;--gold:#ffca55}
+*{box-sizing:border-box}body{margin:0;font-family:Arial,"Noto Sans Devanagari",sans-serif;color:#1d2940;background:var(--light);line-height:1.6}
+header{background:linear-gradient(120deg,#173b9a,#3478ed);color:white;padding:22px 6% 55px}
+nav{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+.logo{font-size:23px;font-weight:800}.navlinks a{color:white;text-decoration:none;margin-left:18px;font-size:14px}
+.hero{max-width:850px;margin:55px auto 10px;text-align:center}.hero h1{font-size:clamp(30px,6vw,52px);line-height:1.2;margin:0 0 15px}.hero p{font-size:18px;opacity:.95}
+.btn{display:inline-block;background:var(--gold);color:#17264a;padding:12px 22px;border-radius:9px;text-decoration:none;font-weight:700;border:0;cursor:pointer}
+main{max-width:1100px;margin:-22px auto 0;padding:0 18px 45px}
+.searchbox{background:white;padding:18px;border-radius:14px;box-shadow:0 8px 25px #182d5b18}
+input,select{width:100%;padding:13px;border:1px solid #d6deef;border-radius:8px;font-size:16px}
+.section{margin-top:38px}.section h2{color:var(--dark);font-size:26px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
+.card{background:white;border-radius:13px;padding:20px;box-shadow:0 5px 18px #182d5b0d;border:1px solid #e8edfa}
+.card .icon{font-size:30px}.card h3{margin:8px 0 5px;color:#1c3c8d}.card p{margin:0 0 13px;color:#58657c}
+.card a{color:var(--blue);font-weight:700;text-decoration:none}
+.notice{background:#fff7df;border-left:5px solid var(--gold);padding:17px;border-radius:8px}
+footer{text-align:center;background:#12264e;color:#e8efff;padding:25px 15px}
+.hidden{display:none}.quiz button{margin:6px 5px 0 0;background:#edf2ff;color:#18377f;border:1px solid #cbd8ff;padding:9px 13px;border-radius:7px;cursor:pointer}
+@media(max-width:600px){.navlinks a{margin:0 10px 0 0}.hero{margin-top:35px}}
+</style>
+</head>
+<body>
+<header>
+<nav><div class="logo">📘 Rajan Study Hub</div><div class="navlinks"><a href="#subjects">विषय</a><a href="#resources">सुविधाएँ</a><a href="#quiz">क्विज़</a></div></nav>
+<div class="hero">
+<h1>सीखो आज, आगे बढ़ो कल!</h1>
+<p>पढ़ाई को आसान बनाने के लिए आपका अपना ऑनलाइन स्टडी प्लेटफॉर्म।</p>
+<a class="btn" href="#subjects">पढ़ाई शुरू करें</a>
+</div>
+</header>
+<main>
+<div class="searchbox">
+<label for="search"><strong>📚 अपना विषय या कक्षा खोजें</strong></label>
+<input id="search" type="search" placeholder="जैसे: गणित, विज्ञान, कक्षा 10..." oninput="filterCards()">
+</div>
+<section class="section" id="subjects">
+<h2>📖 कक्षा और विषय</h2>
+<div class="grid" id="cards">
+<div class="card" data-key="कक्षा 6 7 8 गणित विज्ञान हिंदी अंग्रेजी"><div class="icon">🧮</div><h3>कक्षा 6–8</h3><p>गणित, विज्ञान, हिंदी और अंग्रेज़ी की तैयारी।</p><a href="#resources">सामग्री देखें →</a></div>
+<div class="card" data-key="कक्षा 9 10 गणित विज्ञान सामाजिक विज्ञान हिंदी"><div class="icon">🔬</div><h3>कक्षा 9–10</h3><p>बोर्ड परीक्षा की तैयारी और महत्वपूर्ण टॉपिक।</p><a href="#resources">सामग्री देखें →</a></div>
+<div class="card" data-key="कक्षा 11 12 भौतिक विज्ञान रसायन जीव विज्ञान गणित"><div class="icon">🎓</div><h3>कक्षा 11–12</h3><p>विषयवार अध्ययन और परीक्षा की तैयारी।</p><a href="#resources">सामग्री देखें →</a></div>
+<div class="card" data-key="सामान्य ज्ञान जीके करंट अफेयर्स"><div class="icon">🌍</div><h3>सामान्य ज्ञान</h3><p>GK और उपयोगी सामान्य जानकारी।</p><a href="#resources">सामग्री देखें →</a></div>
+</div>
+</section>
+<section class="section" id="resources">
+<h2>✨ वेबसाइट की सुविधाएँ</h2>
+<div class="grid">
+<div class="card"><div class="icon">📝</div><h3>नोट्स</h3><p>यहाँ अपने अध्याय के नोट्स और PDF के लिंक जोड़ें।</p></div>
+<div class="card"><div class="icon">▶️</div><h3>वीडियो पाठ</h3><p>यहाँ YouTube पर पढ़ाई के वीडियो जोड़ें।</p></div>
+<div class="card"><div class="icon">📋</div><h3>मॉडल पेपर</h3><p>अभ्यास प्रश्न और पुराने प्रश्नपत्र जोड़ें।</p></div>
+</div>
+</section>
+<section class="section quiz" id="quiz">
+<h2>🧠 छोटा अभ्यास</h2>
+<div class="card">
+<h3>भारत की राजधानी क्या है?</h3>
+<button onclick="answer(false)">मुंबई</button><button onclick="answer(true)">नई दिल्ली</button><button onclick="answer(false)">कोलकाता</button>
+<p id="result" aria-live="polite"></p>
+</div>
+</section>
+<section class="section"><div class="notice"><strong>📢 सूचना:</strong> यह आपकी शुरुआती वेबसाइट है। इसमें अपने असली नोट्स, PDF, वीडियो और संपर्क जानकारी जोड़कर इसे छात्रों के लिए उपयोगी बना सकते हैं।</div></section>
+</main>
+<footer>© 2026 Rajan Study Hub · शिक्षा सबके लिए</footer>
+<script>
+function filterCards(){const q=document.getElementById('search').value.toLowerCase();document.querySelectorAll('#cards .card').forEach(c=>{c.classList.toggle('hidden',!((c.innerText+' '+c.dataset.key).toLowerCase().includes(q)))})}
+function answer(ok){document.getElementById('result').textContent=ok?'✅ बिल्कुल सही! नई दिल्ली भारत की राजधानी है।':'❌ फिर से कोशिश करें। सही उत्तर: नई दिल्ली।'}
+</script>
+</body>
+</html>
